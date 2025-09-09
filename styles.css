@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+header {
+    background-image: radial-gradient(#4a4a4a 1px, transparent 1px);
+    background-size: 15px 15px;
+    background-color: #212529;
+    color: #f8f9fa;
+    padding: 20px 10px 60px 10px;
+}
+
+.barra-navegacion {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.barra-navegacion a {
+    margin: 0 15px;
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.seccion-titulo {
+    text-align: center;
+    padding: 0 20px;
+}
+
+.seccion-titulo h1 {
+    margin: 0 auto;
+    font-size: 2.1rem;
+    font-weight: 500;
+    border-bottom: 3px solid #5cace4;
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+.contenedor-principal {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+    gap: 20px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid #dee2e6;
+}
+
+.tarjeta-info {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    width: 300px;
+    padding: 10px;
+}
+
+.tarjeta-info h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #343a40;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tarjeta-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tarjeta-info ul li {
+    padding: 6px 0;
+    line-height: 1.6;
+    color: #495057;
+}
+
+.tarjeta-info ul li::before {
+    content: '–';
+    margin-right: 10px;
+    color: #6c757d;
+}
+
+.contenido-simple {
+    align-items: center;
+    text-align: center;
+    max-width: 800px;
+}
+.icono-grande {
+    font-size: 5rem;
+    color: #3498db;
+    margin-bottom: 20px;
+}
+.texto-introduccion {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: #555;
+}
+
+.contenido-texto {
+    display: block;
+    max-width: 800px;
+    text-align: left;
+}
+.contenido-texto h2 {
+    font-size: 1.6rem;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.contenido-texto p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}
+.contenido-texto ul, .contenido-texto ol {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+.contenido-texto ul li, .contenido-texto ol li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+.contenido-texto strong {
+    color: #2c3e50;
+}
+.imagen-contenido {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.referencias ul li {
+    font-size: 1rem;
+    color: #555;
+    word-break: break-all;
+}
+
